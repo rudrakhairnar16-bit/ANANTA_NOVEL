@@ -44,7 +44,9 @@ def archive_contents(raw):
                 if stream is None:
                     raise PortalError(f"Unable to read committed archive entry: {name}")
                 content[name] = stream.read()
-                modes[name] = member.mode & 0o777
+                # Git stores only the executable bit; tar.umask may add group
+                # write permission. Emit the canonical safe Git file modes.
+                modes[name] = 0o755 if member.mode & 0o111 else 0o644
     except tarfile.TarError as exc:
         raise PortalError("Cannot read the committed repository archive.") from exc
     return content, modes

@@ -41,7 +41,7 @@ class CompletePackageTests(unittest.TestCase):
         with tarfile.open(fileobj=result, mode="w:") as archive:
             for name, raw, kind in entries:
                 entry = tarfile.TarInfo(name)
-                entry.mode = 0o755 if name.endswith(".sh") else 0o644
+                entry.mode = 0o775 if name.endswith(".sh") else 0o664  # Git tar.umask-style modes
                 if kind == "symlink":
                     entry.type = tarfile.SYMTYPE
                     entry.linkname = "../../outside"
