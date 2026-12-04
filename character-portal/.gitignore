@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+backups/
+.runtime/
+*.tmp
+.DS_Store
+data/.writer.lock

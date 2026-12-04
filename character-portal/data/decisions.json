@@ -1,0 +1,901 @@
+{
+  "schema_version": 1,
+  "revision": 39,
+  "decisions": {
+    "rudra-vashisht::turning-choice": {
+      "draft": null,
+      "approved": "Trust a teammate's informed decision with real responsibility instead of doing everything himself. aadhaya ke saath chul bula rishta jaise shivaay and anika from ishqbaaz and brother like bond with veer and best sister like ira",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:13:16.140967+00:00"
+    },
+    "rudra-vashisht::goal": {
+      "draft": null,
+      "approved": "Apni power ko samajhna, control seekhna aur us par bharosa paana; consequences ki responsibility lena. saath main apne logo ka dhyan rakhna not by visibility care but invisible wall jo koi bhi problem uske logo pe aane na de.",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:11:52.081213+00:00"
+    },
+    "rudra-vashisht::fear": {
+      "draft": null,
+      "approved": "Power se kisi apne ko chot pahunchana AND zaroorat par power theek se use na kar paana. Dono selected; no primary/secondary ranking. uski powers ki limit nhi hain isiliye wo khud se bhi kabhi darta hain ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:12:40.978140+00:00"
+    },
+    "rudra-vashisht::flaw": {
+      "draft": null,
+      "approved": "Sab zimmedari khud le lena; pressure mein har problem akele solve karne ki koshish.",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:12:51.701762+00:00"
+    },
+    "rudra-vashisht::weapon-principle": {
+      "draft": null,
+      "approved": "Har form ka distinct weapon Rudra ki khud ki energy se banega. Story mein connection aur control training zaroori; instant mastery nahi. hart form ka sabka alag weapon ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:14:04.783548+00:00"
+    },
+    "rudra-vashisht::jaagrut-role": {
+      "draft": null,
+      "approved": "Selected target par precise, controlled attack. damage on large area and if hit target it erased the cut part ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:14:49.998891+00:00"
+    },
+    "rudra-vashisht::connection-rule": {
+      "draft": null,
+      "approved": "Only the currently active form's weapon is available; switching the source off ends the held weapon, not force already released.",
+      "status": "approved",
+      "input_mode": "option",
+      "updated_at": "2026-11-19T05:15:15.994392+00:00"
+    },
+    "rudra-vashisht::limits-injuries": {
+      "draft": null,
+      "approved": "sabke power form ke last step main healing power milegi except aadhaya uske paas powers hogi khud ko aur dusro ko thik karne ki par baad me reveal hjoga jab tak wo apne powers par control nhi karegi pura tab tak uske life energy kam hogi healing ke waqt",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:17:09.867191+00:00"
+    },
+    "rudra-vashisht::relationships": {
+      "draft": null,
+      "approved": "Equal partnership with Aadhya; honest challenge from Veer; respect Ira's judgement/evidence. Ram earns trust with accountability, not compulsory forgiveness.",
+      "status": "approved",
+      "input_mode": "option",
+      "updated_at": "2026-11-19T05:17:47.727503+00:00"
+    },
+    "rudra-vashisht::fatherhood": {
+      "draft": null,
+      "approved": "Guide Rudhransh as a person with choices, not a project to fulfil his father's fears. sirf yehi nhi hain uske personal and warrior life bhi badhegi matlab evolve hogi ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:20:01.693630+00:00"
+    },
+    "rudra-vashisht::notes": {
+      "draft": null,
+      "approved": "rudra ko hum try kare har kul se jod ne ki aur aadhaya ko  bhi matlab parents grand parents aadhaya ke jisse rudransh ke power sko justification mile aur mujhe lag raha character ka development bhhi aura farmer hona chahiye",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:21:47.253548+00:00"
+    },
+    "rudra-vashisht::identity-timeline": {
+      "draft": null,
+      "approved": "beech me beech main saga ke age gap dikhana jyada nhi ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:26:27.171038+00:00"
+    },
+    "rudra-vashisht::voice": {
+      "draft": null,
+      "approved": "ambivert matlab logo ke saamne care nhi karta mazak banata hain par andar se care karta hain jo feel karta hain wo express nhi kar pata aur voice bohot ki attractive eyes light brown aur ha baal chote ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:29:39.440867+00:00"
+    },
+    "rudra-vashisht::accountability": {
+      "draft": null,
+      "approved": "uske liye prophesy hogi vedic kul ki taraf se iska janam hi isiliye hua hain ki yeh destroy kar sake ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:31:00.910480+00:00"
+    },
+    "rudra-vashisht::psychological-arc": {
+      "draft": null,
+      "approved": "Belief → pressure → costly choice → changed behaviour. Not just a bigger form or one sad flashback.",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:31:49.635645+00:00"
+    },
+    "rudra-vashisht::knowledge-timing": {
+      "draft": null,
+      "approved": "rudra ko apne answers pehle situations , fir log aur fir mentors and friends and at last khud me dhundega",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:32:44.639812+00:00"
+    },
+    "rudra-companion::species": {
+      "draft": null,
+      "approved": "OX which can run in water not fly with wings but fly while walking in air and extreme strength as it is come on earth or gifted by maha devtas all after tournament by rudra's  performance but before that everyone in tournament use their companion while fighting and all animals companions live on partners body as tatooo",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:36:01.673889+00:00"
+    },
+    "rudra-companion::personality": {
+      "draft": null,
+      "approved": "A distinctive temperament, its own needs and a relationship that changes both partners.",
+      "status": "approved",
+      "input_mode": "option",
+      "updated_at": "2026-11-19T05:36:21.479412+00:00"
+    },
+    "rudra-companion::ability": {
+      "draft": null,
+      "approved": "decide by your self . when he needs him in extremes also the ox named  Vasu never live him and ox fianl form when he fights is ox with  golden designs on it ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:39:23.312862+00:00"
+    },
+    "rudra-companion::care": {
+      "draft": null,
+      "approved": "Finite capability, earned coordination and real care. No free healing or travel key. but in starting it act like pikachu in pokemon with ash when journey begans ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:40:12.445928+00:00"
+    },
+    "rudra-companion::introduction": {
+      "draft": null,
+      "approved": "after the tournament given by maha devtas it has powers of all mahadevtas strength and immunity",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:41:22.427441+00:00"
+    },
+    "rudra-companion::notes": {
+      "draft": null,
+      "approved": "character development like pikachu little bit of jeaouls with aadhaya and lot's of love to rudransh",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:42:31.508591+00:00"
+    },
+    "aadhya-sharma::turning-choice": {
+      "draft": null,
+      "approved": "Decline an impressive intervention she cannot responsibly sustain, accept someone's disappointment, and help choose a less dramatic workable alternative. very stubborn but emotionally intelligent not introvert but extrovert with limited peoples and some times uses punches on tharki people to make them confuse ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:46:00.919831+00:00"
+    },
+    "aadhya-sharma::fear": {
+      "draft": null,
+      "approved": "Let one specific fear influence a costly choice, not just a speech. demeainig  thougts and phobia of hurting people she is not people pleaser but she defiitely fells guilty which is removed by ira after some time \n",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:50:01.539903+00:00"
+    },
+    "aadhya-sharma::flaw": {
+      "draft": null,
+      "approved": "She can confuse being needed with being valued; her growth includes refusing a request without withdrawing her care.",
+      "status": "approved",
+      "input_mode": "option",
+      "updated_at": "2026-11-19T05:52:02.572348+00:00"
+    },
+    "aadhya-sharma::backstory": {
+      "draft": null,
+      "approved": "Build from verified history. Add a specific formative choice only as a new proposal. as diffeent kuls  come together in a clan for marriage and kids  as her lineage ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:54:22.111186+00:00"
+    },
+    "aadhya-sharma::accountability": {
+      "draft": null,
+      "approved": "it's on you decide surprise factor create karna ok ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:55:05.594509+00:00"
+    },
+    "aadhya-sharma::relationships": {
+      "draft": null,
+      "approved": "Let affection include frank disagreement. Her consent and future leadership are independent of whether Rudra agrees with her. which does not mean she is not hurt from in sioide\n",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:55:52.221358+00:00"
+    },
+    "aadhya-sharma::training": {
+      "draft": null,
+      "approved": "Preparation, limited attempts, stopping, setbacks and recovery. No automatic mastery.",
+      "status": "approved",
+      "input_mode": "option",
+      "updated_at": "2026-11-19T05:56:06.852985+00:00"
+    },
+    "aadhya-sharma::notes": {
+      "draft": null,
+      "approved": "she will be the leader and very ruthless for cruels after the separtion of rudra and his son ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:56:49.483472+00:00"
+    },
+    "aadhya-sharma::identity-timeline": {
+      "draft": null,
+      "approved": "no changes time gaps me sabki age badhegi ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:58:37.324041+00:00"
+    },
+    "aadhya-sharma::voice": {
+      "draft": null,
+      "approved": "soft , apperance black hair not wearing more accessories and lives simple but with high standards ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:58:09.645033+00:00"
+    },
+    "aadhya-sharma::psychological-arc": {
+      "draft": null,
+      "approved": "what she belives she can save everyone burt later she realises that she can not save everyone ",
+      "status": "approved",
+      "input_mode": "custom",
+      "updated_at": "2026-11-19T05:59:25.001309+00:00"
+    }
+  },
+  "custom_entities": [],
+  "archived": [],
+  "history": [
+    {
+      "id": "013767ba04b74c26abdf6ed6c774a7ff",
+      "at": "2026-11-19T05:10:39.218831+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "turning-choice",
+      "label": "Rudra Vashisht · His growth, in a real choice",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Trust a teammate's informed decision with real responsibility instead of doing everything himself. aadhaya ke saath chul bula rishta jaise shivaay and anika from ishqbaaz and brother like bond with veer and best sister like ira",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:10:39.218773+00:00"
+      }
+    },
+    {
+      "id": "4f256585f79d491999dcefb2f0ac0a7c",
+      "at": "2026-11-19T05:11:52.081263+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "goal",
+      "label": "Rudra Vashisht · His own goal",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Apni power ko samajhna, control seekhna aur us par bharosa paana; consequences ki responsibility lena. saath main apne logo ka dhyan rakhna not by visibility care but invisible wall jo koi bhi problem uske logo pe aane na de.",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:11:52.081213+00:00"
+      }
+    },
+    {
+      "id": "c41baf01a8a543e98b62d5b97b0c0ab3",
+      "at": "2026-11-19T05:12:13.340376+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "fear",
+      "label": "Rudra Vashisht · His two power-related fears",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Power se kisi apne ko chot pahunchana AND zaroorat par power theek se use na kar paana. Dono selected; no primary/secondary ranking.",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:12:13.340333+00:00"
+      }
+    },
+    {
+      "id": "4c2a3579f72247aaae1bd50fdd34c4d3",
+      "at": "2026-11-19T05:12:40.978181+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "fear",
+      "label": "Rudra Vashisht · His two power-related fears",
+      "before": {
+        "draft": null,
+        "approved": "Power se kisi apne ko chot pahunchana AND zaroorat par power theek se use na kar paana. Dono selected; no primary/secondary ranking.",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:12:13.340333+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "Power se kisi apne ko chot pahunchana AND zaroorat par power theek se use na kar paana. Dono selected; no primary/secondary ranking. uski powers ki limit nhi hain isiliye wo khud se bhi kabhi darta hain ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:12:40.978140+00:00"
+      }
+    },
+    {
+      "id": "2af529daaf1843f1b7fe787e27d17526",
+      "at": "2026-11-19T05:12:51.701807+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "flaw",
+      "label": "Rudra Vashisht · The flaw he must face",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Sab zimmedari khud le lena; pressure mein har problem akele solve karne ki koshish.",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:12:51.701762+00:00"
+      }
+    },
+    {
+      "id": "80e945c81e2244428df2d0a1057ee452",
+      "at": "2026-11-19T05:13:16.141016+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "turning-choice",
+      "label": "Rudra Vashisht · His growth, in a real choice",
+      "before": {
+        "draft": null,
+        "approved": "Trust a teammate's informed decision with real responsibility instead of doing everything himself. aadhaya ke saath chul bula rishta jaise shivaay and anika from ishqbaaz and brother like bond with veer and best sister like ira",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:10:39.218773+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "Trust a teammate's informed decision with real responsibility instead of doing everything himself. aadhaya ke saath chul bula rishta jaise shivaay and anika from ishqbaaz and brother like bond with veer and best sister like ira",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:13:16.140967+00:00"
+      }
+    },
+    {
+      "id": "e72711b1d1544f3e85432046f5d6e22c",
+      "at": "2026-11-19T05:14:04.783589+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "weapon-principle",
+      "label": "Rudra Vashisht · Own-energy weapons & training",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Har form ka distinct weapon Rudra ki khud ki energy se banega. Story mein connection aur control training zaroori; instant mastery nahi. hart form ka sabka alag weapon ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:14:04.783548+00:00"
+      }
+    },
+    {
+      "id": "e81c51ed1d3840a68a8ac8d79d479e59",
+      "at": "2026-11-19T05:14:49.998935+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "jaagrut-role",
+      "label": "Rudra Vashisht · Jaagrut: primary weapon role",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Selected target par precise, controlled attack. damage on large area and if hit target it erased the cut part ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:14:49.998891+00:00"
+      }
+    },
+    {
+      "id": "405c3ed967ac45988c04e288a95b371d",
+      "at": "2026-11-19T05:15:15.994429+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "connection-rule",
+      "label": "Rudra Vashisht · Weapon connection: exact rule",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Only the currently active form's weapon is available; switching the source off ends the held weapon, not force already released.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:15:15.994392+00:00"
+      }
+    },
+    {
+      "id": "a13578ce65c54f8cadddc4b0460cb7d9",
+      "at": "2026-11-19T05:17:09.867240+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "limits-injuries",
+      "label": "Rudra Vashisht · Power / technique / injury & recovery plan",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "sabke power form ke last step main healing power milegi except aadhaya uske paas powers hogi khud ko aur dusro ko thik karne ki par baad me reveal hjoga jab tak wo apne powers par control nhi karegi pura tab tak uske life energy kam hogi healing ke waqt",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:17:09.867191+00:00"
+      }
+    },
+    {
+      "id": "ff3f859657124167995a7d56277f9465",
+      "at": "2026-11-19T05:17:47.727538+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "relationships",
+      "label": "Rudra Vashisht · How he loves without controlling",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Equal partnership with Aadhya; honest challenge from Veer; respect Ira's judgement/evidence. Ram earns trust with accountability, not compulsory forgiveness.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:17:47.727503+00:00"
+      }
+    },
+    {
+      "id": "99f2c30207e74c11855dbce129f94859",
+      "at": "2026-11-19T05:20:01.693719+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "fatherhood",
+      "label": "Rudra Vashisht · Later: the kind of father he becomes",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Guide Rudhransh as a person with choices, not a project to fulfil his father's fears. sirf yehi nhi hain uske personal and warrior life bhi badhegi matlab evolve hogi ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:20:01.693630+00:00"
+      }
+    },
+    {
+      "id": "b1251cb196cb477e8fc4ea37dfdc13d1",
+      "at": "2026-11-19T05:21:47.253608+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "notes",
+      "label": "Rudra Vashisht · Your notes",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "rudra ko hum try kare har kul se jod ne ki aur aadhaya ko  bhi matlab parents grand parents aadhaya ke jisse rudransh ke power sko justification mile aur mujhe lag raha character ka development bhhi aura farmer hona chahiye",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:21:47.253548+00:00"
+      }
+    },
+    {
+      "id": "5d14e247f617435bb0e516615e2da637",
+      "at": "2026-11-19T05:26:27.171121+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "identity-timeline",
+      "label": "Rudra Vashisht · Identity / alias / age / timeline revision",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "beech me beech main saga ke age gap dikhana jyada nhi ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:26:27.171038+00:00"
+      }
+    },
+    {
+      "id": "9bb656a4607545e3bd2eb530482a4da1",
+      "at": "2026-11-19T05:29:39.440907+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "voice",
+      "label": "Rudra Vashisht · Voice & personal contradiction",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "ambivert matlab logo ke saamne care nhi karta mazak banata hain par andar se care karta hain jo feel karta hain wo express nhi kar pata aur voice bohot ki attractive eyes light brown aur ha baal chote ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:29:39.440867+00:00"
+      }
+    },
+    {
+      "id": "0f17b88e6d514f5fb2e92d95192d01dc",
+      "at": "2026-11-19T05:31:00.910516+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "accountability",
+      "label": "Rudra Vashisht · Secrets, formative harm & accountability",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "uske liye prophesy hogi vedic kul ki taraf se iska janam hi isiliye hua hain ki yeh destroy kar sake ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:31:00.910480+00:00"
+      }
+    },
+    {
+      "id": "54f10404af144f6796c94ba0ae1d198f",
+      "at": "2026-11-19T05:31:49.635710+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "psychological-arc",
+      "label": "Rudra Vashisht · The psychological change over time",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Belief → pressure → costly choice → changed behaviour. Not just a bigger form or one sad flashback.",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:31:49.635645+00:00"
+      }
+    },
+    {
+      "id": "c16196a9f2a34a9da599c118d770eef4",
+      "at": "2026-11-19T05:32:44.639852+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-vashisht",
+      "field_id": "knowledge-timing",
+      "label": "Rudra Vashisht · Who knows what, and when?",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "rudra ko apne answers pehle situations , fir log aur fir mentors and friends and at last khud me dhundega",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:32:44.639812+00:00"
+      }
+    },
+    {
+      "id": "b43ef2b8a39948d48ec8f87282d1ae4f",
+      "at": "2026-11-19T05:36:01.673922+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "species",
+      "label": "Rudra's companion · open · Species / name / identity",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "OX which can run in water not fly with wings but fly while walking in air and extreme strength as it is come on earth or gifted by maha devtas all after tournament by rudra's  performance but before that everyone in tournament use their companion while fighting and all animals companions live on partners body as tatooo",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:36:01.673889+00:00"
+      }
+    },
+    {
+      "id": "63a04ceac0e64be09fb7fa7b2f4f7b74",
+      "at": "2026-11-19T05:36:21.479459+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "personality",
+      "label": "Rudra's companion · open · Personality & emotional bond",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "A distinctive temperament, its own needs and a relationship that changes both partners.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:36:21.479412+00:00"
+      }
+    },
+    {
+      "id": "ab321c3456564bdfb6ae0530b447011f",
+      "at": "2026-11-19T05:39:23.312898+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "ability",
+      "label": "Rudra's companion · open · Ability / support role",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "decide by your self . when he needs him in extremes also the ox named  Vasu never live him and ox fianl form when he fights is ox with  golden designs on it ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:39:23.312862+00:00"
+      }
+    },
+    {
+      "id": "ac70fed6d108496d961218ab65c3e11a",
+      "at": "2026-11-19T05:40:12.445960+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "care",
+      "label": "Rudra's companion · open · Training, care & counter",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Finite capability, earned coordination and real care. No free healing or travel key. but in starting it act like pikachu in pokemon with ash when journey begans ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:40:12.445928+00:00"
+      }
+    },
+    {
+      "id": "0aa4f969efaa4f55b70cb4b3f6849906",
+      "at": "2026-11-19T05:41:00.955694+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "introduction",
+      "label": "Rudra's companion · open · How the bond enters the story",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "after the tournament given by maha devtas it has powers of all mahadevtas strength and immunity",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:41:00.955657+00:00"
+      }
+    },
+    {
+      "id": "6a8642f1afe04c7da116391622631725",
+      "at": "2026-11-19T05:41:22.427472+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "introduction",
+      "label": "Rudra's companion · open · How the bond enters the story",
+      "before": {
+        "draft": null,
+        "approved": "after the tournament given by maha devtas it has powers of all mahadevtas strength and immunity",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:41:00.955657+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "after the tournament given by maha devtas it has powers of all mahadevtas strength and immunity",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:41:22.427441+00:00"
+      }
+    },
+    {
+      "id": "ff18d1ff8cd84aa181fd222b60a54a5c",
+      "at": "2026-11-19T05:41:47.479206+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "notes",
+      "label": "Rudra's companion · open · Your notes",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "character development like pikachu ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:41:47.479173+00:00"
+      }
+    },
+    {
+      "id": "5d3161793a2942a18e12e3f6f9359a0f",
+      "at": "2026-11-19T05:42:31.508641+00:00",
+      "action": "finalise",
+      "entity_id": "rudra-companion",
+      "field_id": "notes",
+      "label": "Rudra's companion · open · Your notes",
+      "before": {
+        "draft": null,
+        "approved": "character development like pikachu ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:41:47.479173+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "character development like pikachu little bit of jeaouls with aadhaya and lot's of love to rudransh",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:42:31.508591+00:00"
+      }
+    },
+    {
+      "id": "aa6956001ccb4fbf8a95719acc9a1b15",
+      "at": "2026-11-19T05:46:00.919874+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "turning-choice",
+      "label": "Aadhya Sharma · A choice that changes the story",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Decline an impressive intervention she cannot responsibly sustain, accept someone's disappointment, and help choose a less dramatic workable alternative. very stubborn but emotionally intelligent not introvert but extrovert with limited peoples and some times uses punches on tharki people to make them confuse ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:46:00.919831+00:00"
+      }
+    },
+    {
+      "id": "614d68a18b224938b65dd5bfdc512947",
+      "at": "2026-11-19T05:50:01.539943+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "fear",
+      "label": "Aadhya Sharma · Fear / private need",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Let one specific fear influence a costly choice, not just a speech. demeainig  thougts and phobia of hurting people she is not people pleaser but she defiitely fells guilty which is removed by ira after some time \n",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:50:01.539903+00:00"
+      }
+    },
+    {
+      "id": "0f81edd4aaa341f4a42c62f9cef4956c",
+      "at": "2026-11-19T05:52:02.572383+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "flaw",
+      "label": "Aadhya Sharma · Flaw / contradiction",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "She can confuse being needed with being valued; her growth includes refusing a request without withdrawing her care.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:52:02.572348+00:00"
+      }
+    },
+    {
+      "id": "c8e7a5f250c8461aa8e88dedd0e4e88e",
+      "at": "2026-11-19T05:54:22.111229+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "backstory",
+      "label": "Aadhya Sharma · Backstory & formative choices",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Build from verified history. Add a specific formative choice only as a new proposal. as diffeent kuls  come together in a clan for marriage and kids  as her lineage ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:54:22.111186+00:00"
+      }
+    },
+    {
+      "id": "4d1b0ceafe674e3ebb2e210b054d56d6",
+      "at": "2026-11-19T05:55:05.594549+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "accountability",
+      "label": "Aadhya Sharma · Secrets, formative harm & accountability",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "it's on you decide surprise factor create karna ok ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:55:05.594509+00:00"
+      }
+    },
+    {
+      "id": "6cd319ee3c7d4c0f893236742a3fce7b",
+      "at": "2026-11-19T05:55:23.902344+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "relationships",
+      "label": "Aadhya Sharma · Relationships & boundaries",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Let affection include frank disagreement. Her consent and future leadership are independent of whether Rudra agrees with her.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:55:23.902297+00:00"
+      }
+    },
+    {
+      "id": "69e7f40dae2f485bb3c62daab2dcbd88",
+      "at": "2026-11-19T05:55:52.221396+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "relationships",
+      "label": "Aadhya Sharma · Relationships & boundaries",
+      "before": {
+        "draft": null,
+        "approved": "Let affection include frank disagreement. Her consent and future leadership are independent of whether Rudra agrees with her.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:55:23.902297+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "Let affection include frank disagreement. Her consent and future leadership are independent of whether Rudra agrees with her. which does not mean she is not hurt from in sioide\n",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:55:52.221358+00:00"
+      }
+    },
+    {
+      "id": "35f8cd8769e6475b8d27293455ef0704",
+      "at": "2026-11-19T05:56:06.853034+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "training",
+      "label": "Aadhya Sharma · Learning, limits & consequences",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "Preparation, limited attempts, stopping, setbacks and recovery. No automatic mastery.",
+        "status": "approved",
+        "input_mode": "option",
+        "updated_at": "2026-11-19T05:56:06.852985+00:00"
+      }
+    },
+    {
+      "id": "d8ae45fa6794409ca90e1a96bcbd1822",
+      "at": "2026-11-19T05:56:49.483509+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "notes",
+      "label": "Aadhya Sharma · Your notes",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "she will be the leader and very ruthless for cruels after the separtion of rudra and his son ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:56:49.483472+00:00"
+      }
+    },
+    {
+      "id": "683295078d384069861d78c07b5a91da",
+      "at": "2026-11-19T05:57:43.729298+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "identity-timeline",
+      "label": "Aadhya Sharma · Identity / alias / age / timeline revision",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "soft , apperance black hair not wearing more accessories and lives simple but with high standards ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:57:43.729265+00:00"
+      }
+    },
+    {
+      "id": "50c7734c9c1d4af9a54410384da3431e",
+      "at": "2026-11-19T05:58:09.645091+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "voice",
+      "label": "Aadhya Sharma · Voice & personal contradiction",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "soft , apperance black hair not wearing more accessories and lives simple but with high standards ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:58:09.645033+00:00"
+      }
+    },
+    {
+      "id": "765b77192c5e478bbf850b7d83c80ec9",
+      "at": "2026-11-19T05:58:37.324111+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "identity-timeline",
+      "label": "Aadhya Sharma · Identity / alias / age / timeline revision",
+      "before": {
+        "draft": null,
+        "approved": "soft , apperance black hair not wearing more accessories and lives simple but with high standards ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:57:43.729265+00:00"
+      },
+      "after": {
+        "draft": null,
+        "approved": "no changes time gaps me sabki age badhegi ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:58:37.324041+00:00"
+      }
+    },
+    {
+      "id": "fd47861951ed4e62852d582e5ec852d9",
+      "at": "2026-11-19T05:59:25.001342+00:00",
+      "action": "finalise",
+      "entity_id": "aadhya-sharma",
+      "field_id": "psychological-arc",
+      "label": "Aadhya Sharma · The psychological change over time",
+      "before": null,
+      "after": {
+        "draft": null,
+        "approved": "what she belives she can save everyone burt later she realises that she can not save everyone ",
+        "status": "approved",
+        "input_mode": "custom",
+        "updated_at": "2026-11-19T05:59:25.001309+00:00"
+      }
+    }
+  ]
+}
